@@ -9,10 +9,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy backend code
 COPY backend/ ./
 
-# Copy model and data files
-COPY backend/model.pkl .
-COPY "TRAINING DATA CSVS/" ./data/
-
 # Expose port
 EXPOSE 8000
 
