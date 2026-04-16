@@ -1,0 +1,3 @@
+# Railway deployment config
+runtime = "python-3.12"
+entrypoint = "python /app/backend/main.py"

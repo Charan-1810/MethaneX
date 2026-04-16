@@ -1,0 +1,52 @@
+{
+  "model_type": "RandomForestRegressor",
+  "train_metrics": {
+    "R\u00b2 Score": 0.9410042107373773,
+    "RMSE": 3.315349591272041,
+    "MAE": 2.200387384507719,
+    "MAPE": 0.0011373010639637153,
+    "Mean Prediction": 1937.4905189495066,
+    "Std Prediction": 12.044854730535974
+  },
+  "test_metrics": {
+    "R\u00b2 Score": 0.47135388276433554,
+    "RMSE": 8.378424858988442,
+    "MAE": 6.5537899515367,
+    "MAPE": 0.003392503836359262,
+    "Mean Prediction": 1937.4894910052772,
+    "Std Prediction": 9.211043403360469
+  },
+  "target_statistics": {
+    "Train Mean": 1937.3377051235834,
+    "Train Std": 13.676303014079329,
+    "Train Min": 1886.7085852171344,
+    "Train Max": 1980.0823122884772,
+    "Test Mean": 1934.7047857310797,
+    "Test Std": 11.614474584379785,
+    "Test Min": 1900.6520935089804,
+    "Test Max": 1957.677930827686
+  },
+  "data_info": {
+    "train_samples": 256,
+    "test_samples": 64,
+    "total_features": 7,
+    "feature_names": [
+      "NDVI",
+      "NDVI_std",
+      "NDWI",
+      "NDWI_std",
+      "latitude",
+      "longitude",
+      "rice_presence"
+    ]
+  },
+  "feature_importance": {
+    "longitude": 0.366326948821992,
+    "latitude": 0.30814711374382636,
+    "NDVI": 0.1322832637047713,
+    "NDVI_std": 0.07529093628316917,
+    "NDWI_std": 0.05799198654319969,
+    "NDWI": 0.056090813294641835,
+    "rice_presence": 0.0038689376083996716
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-04-09T17:47:18.479911",
+  "model": {
+    "type": "RandomForestRegressor",
+    "n_estimators": 50,
+    "hyperparameters": {
+      "n_estimators": 50,
+      "max_depth": null,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "random_state": 42
+    }
+  },
+  "data": {
+    "total_regions": 3038,
+    "regions_with_rice": 328,
+    "regions_filtered": 2710,
+    "training_samples": 262,
+    "test_samples": 65,
+    "n_features": 7,
+    "geographic_coverage": [
+      "Bihar",
+      "Odisha",
+      "WestBengal",
+      "TamilNadu"
+    ]
+  },
+  "performance": {
+    "train": {
+      "r2": 0.9410042107373773,
+      "rmse": 3.315349591272041,
+      "mae": 2.200387384507719,
+      "mape": 0.0011373010639637153
+    },
+    "test": {
+      "r2": 0.47135388276433554,
+      "rmse": 8.378424858988442,
+      "mae": 6.5537899515367,
+      "mape": 0.003392503836359262
+    },
+    "cross_validation": {
+      "mean_r2": 0.6274948933413633,
+      "std_r2": 0.10898092077545954,
+      "fold_scores": [
+        0.47850716724051556,
+        0.7741023121325609,
+        0.6245393000985037,
+        0.7186788202637745,
+        0.541646866971462
+      ]
+    }
+  },
+  "feature_importance": {
+    "longitude": 0.366326948821992,
+    "latitude": 0.30814711374382636,
+    "NDVI": 0.1322832637047713,
+    "NDVI_std": 0.07529093628316917,
+    "NDWI_std": 0.05799198654319969,
+    "NDWI": 0.056090813294641835,
+    "rice_presence": 0.0038689376083996716
+  },
+  "residuals": {
+    "mean": -2.7847052741975276,
+    "std": 7.964583168308214,
+    "min": -37.253699997736476,
+    "max": 12.454833296442985
+  }
+}
